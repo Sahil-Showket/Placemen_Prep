@@ -11,10 +11,10 @@ function createCounter(){
     }
 }
 
-c1 = createCounter();
+const c1 = createCounter();
 console.log(c1.getCount());
 
-c2 = createCounter();
+const c2 = createCounter();
 console.log(c2.getCount());
 
 c1.incrementCounter();
